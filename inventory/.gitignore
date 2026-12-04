@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.angular/
+backend/target/
+backend/uploads/
+.idea/
+.vscode/
